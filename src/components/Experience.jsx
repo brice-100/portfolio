@@ -6,6 +6,10 @@ import imgREACT from "../assets/techno/react.png";
 import imgJAVA from "../assets/techno/java.png";
 import imgVERCEL from "../assets/techno/vercel.png";
 import imgTAILWIND from "../assets/techno/tailwind.png";
+import imgFIREBASE from "../assets/techno/firebase.png";
+import imgMYSQL from "../assets/techno/sql.png";
+import imgGIT from "../assets/techno/git.png";
+import imgGITHUB from "../assets/techno/github.png";
 
 const skills = [
     {id:1, name:"HTML", image: imgHTML},
@@ -15,6 +19,10 @@ const skills = [
     {id:5, name:"java", image: imgJAVA },
     {id:6, name:"tailwind CSS", image: imgTAILWIND },
     {id:7, name:"vercel", image: imgVERCEL },
+    {id:8, name:"firebase", image: imgFIREBASE },
+    {id:9, name:"mysql", image: imgMYSQL },
+     {id:10, name:"git", image: imgGIT },
+      {id:11, name:"github", image: imgGITHUB },
 ]
 
 const Experience = () => {
